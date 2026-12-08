@@ -69,9 +69,10 @@ Ph.D. Candidate; **GPA: 3.96/4.0**
 
 ## Work Experience
 
-**Intern** — *Amazon*  
-*Summer 2026*  
-<!-- TODO: team, exact role title, and 1-2 publicly shareable bullets on the work -->
+**Applied Scientist Intern** — *Amazon, Bellevue, WA*  
+*Jun 2026 – Sep 2026*  
+- Research on post-training methods for large language models, focusing on multilingual and cross-cultural alignment, generalization and robustness.  
+- Studied how post-training objectives and data distributions shape model consistency, stability and failure modes across languages and under distribution shift.  
 
 **Graduate Student Researcher** — *University of California San Diego*  
 *Spring 2024 – Present*  
@@ -95,7 +96,10 @@ Supervisor: **Dr. Jessica Arlett**
   Developed physics-inspired models to explain robust generalization in overparameterized neural networks, informing scalable and reliable AI design.  
   *Accepted in* **Physical Review Letters** *(2026)*, [arXiv:2607.04135](https://arxiv.org/abs/2607.04135).  
 
-- **Project 2: Learning Algorithms for Emergent Symmetry Discovery in Physical Systems** *(Apr 2025 – Present)*  
+- **Project 2: Corresponding-State Theory of Learning Dynamics** *(May 2026 – Present)*  
+  Statistical-mechanical theory showing how width, data scale, noise, sampling and regularization combine into a few variables that govern learning dynamics, so different model configurations share whole training and generalization trajectories after rescaling. *(Manuscript in preparation.)*
+
+- **Project 3: Learning Algorithms for Emergent Symmetry Discovery in Physical Systems** *(Apr 2025 – Present)*  
   Designed learning algorithms to identify hidden symmetries and invariant structures from physical data.  
   Combined theoretical analysis with data-driven modeling to enhance interpretability. *(Manuscript in preparation.)*
 

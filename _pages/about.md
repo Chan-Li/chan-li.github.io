@@ -14,12 +14,14 @@ I am a fourth-year Ph.D. candidate in the **Department of Physics** at the [**Un
 
 I study **how neural networks learn**: their training dynamics, why they generalize, and what they forget when they are trained further. I use statistical physics to analyze these questions and check the answers with large-scale simulations. My work has appeared in *Physical Review Letters*, *Physical Review E* and *Physical Review Research*.
 
+In summer 2026 I was an **Applied Scientist Intern at Amazon** (Bellevue, WA), working on **post-training of large language models**: multilingual and cross-cultural alignment, and how post-training objectives and data distributions shape model consistency, stability and failure modes across languages and under distribution shift.
+
 > **I am looking for full-time roles in LLM post-training** (fine-tuning, RLHF / RL from feedback, evaluation) starting in 2027.
 
 ## News
 
 - **2026**: My paper on why overparameterized models keep generalizing after they fit their training data was accepted in *Physical Review Letters* ([arXiv:2607.04135](https://arxiv.org/abs/2607.04135), [code](https://github.com/Chan-Li/broken-ergodicity-double-descent)).
-- **Summer 2026**: Internship at **Amazon**.<!-- TODO: team, role title and a one-line, publicly shareable description of the work -->
+- **Jun–Sep 2026**: Applied Scientist Intern at **Amazon**, working on LLM post-training.
 - **Mar 2025**: Talk at the APS March Meeting on double descent as a phase transition.
 
 ## How my research connects to post-training
@@ -27,6 +29,7 @@ I study **how neural networks learn**: their training dynamics, why they general
 - **Forgetting during further training.** I built a Bayesian framework for continual learning ([PRE 2023](/publication/2023-7-28-VCL-number-3)) that limits catastrophic forgetting, the same problem behind the capability loss seen after fine-tuning and RLHF.
 - **Training dynamics and overfitting.** My PRL paper explains, with dynamical mean-field theory, when and why a model generalizes beyond the point where it fits its training data, the regime that SFT and RL fine-tuning often operate in.
 - **Credit assignment and uncertainty.** Earlier work ([PRL 2020](/publication/2020-10-06-CAP-number-1), [PRE 2023](/publication/2023-2-16-TCAP-number-2)) studies which parameters drive a decision and how weight uncertainty shapes learning.
+- **Industry post-training.** At Amazon I worked on multilingual and cross-cultural alignment of LLMs and its robustness under distribution shift.
 - **Hands-on LLM engineering.** Transformers and language models written from scratch, and a study of how faults propagate through multi-agent LLM workflows; see [Projects](/portfolio/).
 
 ## Background
