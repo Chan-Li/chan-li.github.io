@@ -20,11 +20,13 @@ As an **Applied Scientist Intern at Amazon** (Bellevue, WA, Jun–Sep 2026), I *
 
 ### Research in academia (Ph.D.)
 
-In my Ph.D. I build **predictive theories of how neural networks learn**, and check them against large-scale simulations.
+In my Ph.D. I study **how neural networks learn**, the same kind of system behind today's large language models. I look for simple rules that explain and predict their behavior, so that building large models can rely less on trial and error.
 
-- **Generalization beyond overfitting.** My recent *Physical Review Letters* paper uses dynamical mean-field theory to explain why overparameterized models keep generalizing after they fit their training data, and identifies the transition where this begins ([arXiv:2607.04135](https://arxiv.org/abs/2607.04135)).
-- **Learning new tasks without losing old ones.** I developed a Bayesian framework for continual learning that predicts when prior knowledge is kept, transferred or overwritten ([PRE 2023](/publication/2023-7-28-VCL-number-3)).
-- **Credit assignment and representations.** Earlier work explains which parameters drive a network's decisions and how hierarchical representations form ([PRL 2020](/publication/2020-10-06-CAP-number-1), [PRR 2023](/publication/2023-4-11-SUV-number-4)).
+- **Why large models don't just memorize.** LLMs have far more parameters than they need to memorize their training data, yet they still work well on new inputs. My *Physical Review Letters* paper explains why: once a neural network is large enough to fit all of its training data, the way it trains changes, and this change is what lets it keep generalizing. This helps explain when adding parameters or data makes a model better, and when it makes it worse ([arXiv:2607.04135](https://arxiv.org/abs/2607.04135)).
+- **Predicting large models from small ones.** I am showing that many training settings, such as model size, amount of data, noise and regularization, combine into a few key quantities. Networks that share these quantities learn in the same way, even if they differ in size. This points to predicting how an expensive large model will train from cheap small experiments (in preparation).
+- **Learning new skills without forgetting old ones.** When a trained network learns a new task, it often loses what it already knew, a central problem when fine-tuning LLMs. I developed a method that lets a network learn tasks one after another while keeping the connections that earlier tasks depend on ([PRE 2023](/publication/2023-7-28-VCL-number-3)).
+- **Which parts of a network do the work.** I showed that only some connections in a trained network matter for its decisions, many can be removed, and what it learns can be described by a few simple patterns ([PRL 2020](/publication/2020-10-06-CAP-number-1), [PRR 2023](/publication/2023-4-11-SUV-number-4)). This kind of understanding helps make models smaller, cheaper and easier to interpret.
+- **Language learning with brain-like rules.** I built a language model that learns with simple, local rules inspired by the brain, and found that, like LLMs, it keeps improving as it sees more data ([PRE 2024](/publication/2024-4-12-PCM-number-5)).
 
 My work has appeared in *Physical Review Letters*, *Physical Review E* and *Physical Review Research*.
 
