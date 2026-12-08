@@ -14,7 +14,11 @@ I am a fourth-year Ph.D. candidate in the **Department of Physics** at the [**Un
 
 I work on **post-training of large language models**. My background is in the statistical physics of learning, and I use it to understand what post-training does to a model.
 
-### Research in academia
+### Research in industry
+
+As an **Applied Scientist Intern at Amazon** (Bellevue, WA, Jun–Sep 2026), I **post-trained LLMs with supervised fine-tuning (SFT) and reinforcement learning** for multilingual and cross-cultural alignment. I studied how post-training objectives and data affect a model's consistency and robustness across languages and under distribution shift. A paper from this work is under review (ACL Rolling Review).
+
+### Research in academia (Ph.D.)
 
 In my Ph.D. I build **predictive theories of how neural networks learn**, and check them against large-scale simulations.
 
@@ -23,10 +27,6 @@ In my Ph.D. I build **predictive theories of how neural networks learn**, and ch
 - **Credit assignment and representations.** Earlier work explains which parameters drive a network's decisions and how hierarchical representations form ([PRL 2020](/publication/2020-10-06-CAP-number-1), [PRR 2023](/publication/2023-4-11-SUV-number-4)).
 
 My work has appeared in *Physical Review Letters*, *Physical Review E* and *Physical Review Research*.
-
-### Research in industry
-
-As an **Applied Scientist Intern at Amazon** (Bellevue, WA, Jun–Sep 2026), I **post-trained LLMs with supervised fine-tuning (SFT) and reinforcement learning** for multilingual and cross-cultural alignment. I studied how post-training objectives and data affect a model's consistency and robustness across languages and under distribution shift. A paper from this work is under review (ACL Rolling Review).
 
 ### What I bring from academia to industry
 
