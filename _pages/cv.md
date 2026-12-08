@@ -71,8 +71,9 @@ Ph.D. Candidate; **GPA: 3.96/4.0**
 
 **Applied Scientist Intern** — *Amazon, Bellevue, WA*  
 *Jun 2026 – Sep 2026*  
-- Research on post-training methods for large language models, focusing on multilingual and cross-cultural alignment, generalization and robustness.  
-- Studied how post-training objectives and data distributions shape model consistency, stability and failure modes across languages and under distribution shift.  
+- Post-trained large language models with supervised fine-tuning (SFT) and reinforcement learning for multilingual and cross-cultural alignment.  
+- Studied how post-training objectives and data shape model consistency, stability and failure modes across languages and under distribution shift.  
+- Paper under review at ACL Rolling Review.  
 
 **Graduate Student Researcher** — *University of California San Diego*  
 *Spring 2024 – Present*  
