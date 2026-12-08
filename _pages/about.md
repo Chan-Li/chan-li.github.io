@@ -12,7 +12,7 @@ redirect_from:
 
 I am a fourth-year Ph.D. candidate in the **Department of Physics** at the [**University of California, San Diego**](https://physics.ucsd.edu/), advised by [**Prof. Nigel Goldenfeld**](https://guava.physics.ucsd.edu/~nigel/), and I expect to graduate in **June 2027**.
 
-I work on **post-training of large language models**. My background is in the statistical physics of learning, and I use it to understand what post-training does to a model.
+I build and study **post-training for large language models** (SFT, RL, reward design), bringing a physicist's approach: find what really drives model behavior, so training becomes predictable instead of trial and error.
 
 ### Research in industry
 
