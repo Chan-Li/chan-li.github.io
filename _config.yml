@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Chan Li"
   avatar           : "profile.png"
-  bio              : "Training dynamics, generalization and fine-tuning of neural networks, through the lens of statistical physics."
+  bio              : "LLM post-training (SFT, RL) and the theory of how neural networks learn."
   location         : "La Jolla, CA"
   employer         :
   googlescholar    : "https://scholar.google.com/citations?user=1-vchYMAAAAJ&hl=zh-en"
