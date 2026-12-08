@@ -10,32 +10,33 @@ redirect_from:
 
 ## About me
 
-I am a third-year Ph.D. candidate in the **Department of Physics** at the [**University of California, San Diego**](https://physics.ucsd.edu/) (UCSD), advised by [**Prof. Nigel Goldenfeld**](https://guava.physics.ucsd.edu/~nigel/). I am expected to graduate in June 2027.  
-My research lies at the intersection of **statistical physics and machine learning**, aiming to apply physics principles to understand the black box of deep learning and design physics-inspired learning algorithms.
+I am a fourth-year Ph.D. candidate in the **Department of Physics** at the [**University of California, San Diego**](https://physics.ucsd.edu/), advised by [**Prof. Nigel Goldenfeld**](https://guava.physics.ucsd.edu/~nigel/), and I expect to graduate in **June 2027**.
 
-I am currently working on:  
-(1) applying statistical and physics-inspired modeling to analyze and optimize learning dynamics in neural networks,  
-(2) studying stability and non-equilibrium behavior to improve the robustness and efficiency of large-scale learning systems,  
-(3) uncovering universal scaling laws and phase-transition–like behaviors that govern model performance, and  
-(4) leveraging principles from statistical physics to develop interpretable, reliable, and scalable machine learning algorithms.  
+I study **how neural networks learn**: their training dynamics, why they generalize, and what they forget when they are trained further. I use statistical physics to analyze these questions and check the answers with large-scale simulations. My work has appeared in *Physical Review Letters*, *Physical Review E* and *Physical Review Research*.
 
-Before joining UC San Diego, I conducted research at [**Sun Yat-sen University**](https://www.sysu.edu.cn/sysuen/) (Guangzhou, China) in the [PMI Lab](https://www.labxing.com/hphuang2018) under the supervision of [**Prof. Haiping Huang**](https://www.labxing.com/files/lab_data/368-1651116724-TsDPO0az.pdf).  
-My earlier research focused on developing statistical-physics-based theories of learning, covering hierarchical credit assignment, emergent representations, continual learning, and predictive coding. These works collectively proposed a unified mean-field and ensemble framework for understanding how biological and artificial neural systems assign, transfer, and preserve information across multiple levels of representation.  
+> **I am looking for full-time roles in LLM post-training** (fine-tuning, RLHF / RL from feedback, evaluation) starting in 2027.
 
-I received my **M.S. in Theoretical Physics** (2020–2023) and **B.S. in Optoelectronic Information Science and Engineering** (2016–2020) from [**Sun Yat-sen University**](https://www.sysu.edu.cn/sysuen/), Guangzhou, China.
+## News
 
-My work has been published in *Physical Review Letters* (the top place in physics to announce rapidly novel exciting results), *Physical Review E*, and *Physical Review Research*.
+- **2026**: My paper on why overparameterized models keep generalizing after they fit their training data was accepted in *Physical Review Letters* ([arXiv:2607.04135](https://arxiv.org/abs/2607.04135), [code](https://github.com/Chan-Li/broken-ergodicity-double-descent)).
+- **Summer 2026**: Internship at **Amazon**.<!-- TODO: team, role title and a one-line, publicly shareable description of the work -->
+- **Mar 2025**: Talk at the APS March Meeting on double descent as a phase transition.
 
-> *I am currently exploring Summer 2026 research internship opportunities in machine learning and data science, aiming to apply my background in theoretical physics and statistical modeling to develop physics-inspired approaches for analyzing and improving modern machine learning systems.*
+## How my research connects to post-training
+
+- **Forgetting during further training.** I built a Bayesian framework for continual learning ([PRE 2023](/publication/2023-7-28-VCL-number-3)) that limits catastrophic forgetting, the same problem behind the capability loss seen after fine-tuning and RLHF.
+- **Training dynamics and overfitting.** My PRL paper explains, with dynamical mean-field theory, when and why a model generalizes beyond the point where it fits its training data, the regime that SFT and RL fine-tuning often operate in.
+- **Credit assignment and uncertainty.** Earlier work ([PRL 2020](/publication/2020-10-06-CAP-number-1), [PRE 2023](/publication/2023-2-16-TCAP-number-2)) studies which parameters drive a decision and how weight uncertainty shapes learning.
+- **Hands-on LLM engineering.** Transformers and language models written from scratch, and a study of how faults propagate through multi-agent LLM workflows; see [Projects](/portfolio/).
+
+## Background
+
+Before UC San Diego I worked in the [PMI Lab](https://www.labxing.com/hphuang2018) at [**Sun Yat-sen University**](https://www.sysu.edu.cn/sysuen/) with [**Prof. Haiping Huang**](https://www.labxing.com/files/lab_data/368-1651116724-TsDPO0az.pdf) on statistical-physics theories of learning: credit assignment, emergent representations, continual learning and predictive coding. I received my **M.S. in Theoretical Physics** (2023) and **B.S. in Optoelectronic Information Science and Engineering** (2020) from Sun Yat-sen University.
 
 ---
 
-## [Link to PDF version of my CV](/files/CL_cv.pdf)
+## [CV (PDF)](/files/CL_cv.pdf)
 
 ## Contact
 
-Feel free to reach out to me at [chan.li.physics@gmail.com](mailto:chan.li.physics@gmail.com) (personal email)  
-or [chanli@ucsd.edu](mailto:chanli@ucsd.edu) (professional email).
-
-
-
+[chan.li.physics@gmail.com](mailto:chan.li.physics@gmail.com) (personal) · [chanli@ucsd.edu](mailto:chanli@ucsd.edu) (UCSD) · [LinkedIn](https://www.linkedin.com/in/chan-li-a062aa283/) · [GitHub](https://github.com/Chan-Li)
