@@ -20,29 +20,22 @@ redirect_from:
 
 ### Personal Information
 **Visa Status:** F-1  
-**Private email:** [chan.li.physics@gmail.com](mailto:chan.li.physics@gmail.com)  
-**Phone:** +1-858-370-9516
+**Email:** [chan.li.physics@gmail.com](mailto:chan.li.physics@gmail.com) · [chanli@ucsd.edu](mailto:chanli@ucsd.edu)  
+**LinkedIn:** [chan-li-a062aa283](https://www.linkedin.com/in/chan-li-a062aa283/) · **GitHub:** [Chan-Li](https://github.com/Chan-Li)
 
 ---
 
 ### Present Position
-**Ph.D. Student in Theoretical Physics**, University of California San Diego *(2023–present)*  
-Scheduled to advance to **Ph.D. candidacy in December 2025**.  
-
----
-
-### Work Details
-**Address:** Room 7258, Urey Hall, University of California San Diego,  
-Department of Physics, 9500 Gilman Drive, La Jolla, CA 92093, USA  
-**Professional email:** [chanli@ucsd.edu](mailto:chanli@ucsd.edu)
+**Ph.D. Candidate in Physics**, University of California San Diego *(2023–present; expected graduation June 2027)*  
+Seeking full-time roles in **LLM post-training** starting 2027.
 
 ---
 
 ## Education
 
 **University of California San Diego (UCSD)** — *La Jolla, USA*  
-**Ph.D. in Physics** *(anticipated June 2028)*  
-Advancement to candidacy scheduled **December 2025**; **GPA: 3.96/4.0**  
+**Ph.D. in Physics** *(expected June 2027)*  
+Ph.D. Candidate; **GPA: 3.96/4.0**  
 *September 2023 – Present*  
 
 **Sun Yat-sen University** — *Guangzhou, China*  
@@ -67,15 +60,20 @@ Advancement to candidacy scheduled **December 2025**; **GPA: 3.96/4.0**
 
 ## Research Interests
 
-- Statistical and probabilistic approaches to understanding learning dynamics and generalization in neural networks.  
-- Bayesian and statistical modeling for interpretable and reliable machine learning systems.  
-- Non-equilibrium and critical phenomena in the optimization and training dynamics of overparameterized models.  
-- Developing scalable and efficient algorithms that integrate theoretical insight with modern deep learning and AI-driven analytics.  
-- Advancing transparent, data-efficient, and theory-guided methodologies for intelligent decision-making and predictive modeling.  
+- Post-training of large language models: fine-tuning, RL from feedback, and evaluation.  
+- Forgetting and capability retention when pretrained models are trained further (continual learning).  
+- Training dynamics, overfitting and generalization of overparameterized models.  
+- Uncertainty and Bayesian methods for reliable models.  
 
 ---
 
 ## Work Experience
+
+**Applied Scientist Intern** — *Amazon, Bellevue, WA*  
+*Jun 2026 – Sep 2026*  
+- Post-trained large language models with supervised fine-tuning (SFT) and reinforcement learning for multilingual and cross-cultural alignment.  
+- Studied how post-training objectives and data shape model consistency, stability and failure modes across languages and under distribution shift.  
+- Paper under review at ACL Rolling Review.  
 
 **Graduate Student Researcher** — *University of California San Diego*  
 *Spring 2024 – Present*  
@@ -95,11 +93,14 @@ Supervisor: **Dr. Jessica Arlett**
 ### **University of California San Diego (UCSD)** — *La Jolla, USA*  
 *Ph.D. Researcher in Physics* | Advisor: **Prof. Nigel Goldenfeld**
 
-- **Project 1: Learning Dynamics and Scaling Behaviors in Large Neural Networks** *(Oct 2024 – Oct 2025)*  
+- **Project 1: Learning Dynamics and Generalization Beyond Overfitting** *(Oct 2024 – 2026)*  
   Developed physics-inspired models to explain robust generalization in overparameterized neural networks, informing scalable and reliable AI design.  
-  *Under review at* **Physical Review Letters** *(top-tier peer-reviewed journal).*  
+  *Accepted in* **Physical Review Letters** *(2026)*, [arXiv:2607.04135](https://arxiv.org/abs/2607.04135).  
 
-- **Project 2: Learning Algorithms for Emergent Symmetry Discovery in Physical Systems** *(Apr 2025 – Present)*  
+- **Project 2: Corresponding-State Theory of Learning Dynamics** *(May 2026 – Present)*  
+  Statistical-mechanical theory showing how width, data scale, noise, sampling and regularization combine into a few variables that govern learning dynamics, so different model configurations share whole training and generalization trajectories after rescaling. *(Manuscript in preparation.)*
+
+- **Project 3: Learning Algorithms for Emergent Symmetry Discovery in Physical Systems** *(Apr 2025 – Present)*  
   Designed learning algorithms to identify hidden symmetries and invariant structures from physical data.  
   Combined theoretical analysis with data-driven modeling to enhance interpretability. *(Manuscript in preparation.)*
 
@@ -147,8 +148,8 @@ Native in Chinese; fluent in English *(IELTS 7.5)*.
 
 ---
 
-##  Publications *(peer-reviewed, comparable to top-tier AI/ML conferences)*
-  <ul>{% for post in site.publications %}
+## Publications
+  <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   

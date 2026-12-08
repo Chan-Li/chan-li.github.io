@@ -6,7 +6,7 @@ excerpt: 'Recurrent neural networks are widely used for modeling spatiotemporal 
 date: 2023-2-16
 venue: 'Physical Review E'
 paperurl: 'https://journals.aps.org/pre/abstract/10.1103/PhysRevE.107.024307'
-citation: 'Wenxuan Zou1,*, Chan Li1,*, and Haiping Huang. (2023). &quot;Ensemble perspective for understanding temporal credit assignment.&quot; <i>Physical Review E</i>.'
+citation: 'Wenxuan Zou*, Chan Li* (co-first authors), and Haiping Huang. (2023). &quot;Ensemble perspective for understanding temporal credit assignment.&quot; <i>Physical Review E</i>.'
 ---
 
 [Download paper here](https://arxiv.org/abs/2102.03740)

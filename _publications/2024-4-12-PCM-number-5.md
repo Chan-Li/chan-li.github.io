@@ -6,7 +6,7 @@ excerpt: 'Large language models based on self-attention mechanisms have achieved
 date: 2024-4-12
 venue: 'Physical Review E'
 paperurl: 'https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.044309'
-citation: 'Chan Li1 and Haiping Huang. (2024). &quot;Meta predictive learning model of languages in neural circuits.&quot; <i>Physical Review E</i>.'
+citation: 'Chan Li, Junbin Qiu, and Haiping Huang. (2024). &quot;Meta predictive learning model of languages in neural circuits.&quot; <i>Physical Review E</i>.'
 ---
 
 [Download paper here](https://arxiv.org/abs/2309.04106)

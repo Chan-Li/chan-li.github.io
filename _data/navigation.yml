@@ -2,6 +2,8 @@
 main:
   - title: "Research"
     url: /publications/
+  - title: "Projects"
+    url: /portfolio/
   - title: "Talks and Posters"
     url: /talks/    
   - title: "Blog Posts"

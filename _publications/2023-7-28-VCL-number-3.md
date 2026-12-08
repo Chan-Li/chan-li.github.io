@@ -6,7 +6,7 @@ excerpt: 'An obstacle to artificial general intelligence is set by continual lea
 date: 2023-7-28
 venue: 'Physical Review E'
 paperurl: 'https://journals.aps.org/pre/abstract/10.1103/PhysRevE.108.014309'
-citation: 'Chan Li1,*, Zhenye Huang2,*, Wenxuan Zou1,*, and Haiping Huang. (2023). &quot;Statistical mechanics of continual learning: Variational principle and mean-field potential.&quot; <i>Physical Review E</i>.'
+citation: 'Chan Li, Zhenye Huang, Wenxuan Zou, and Haiping Huang. (2023). &quot;Statistical mechanics of continual learning: Variational principle and mean-field potential.&quot; <i>Physical Review E</i>.'
 ---
 
 [Download paper here](https://arxiv.org/abs/2212.02846)
